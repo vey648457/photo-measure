@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "3.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v302.apk.b64",
-  "notes": "CDR看图新增未转曲提示：含未转曲文字时提示并列出字体名。"
+  "versionCode": 57,
+  "versionName": "3.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v303.apk.b64",
+  "notes": "大文件打开大幅提速，修复颜色/黑块显示，切后台回来不重复打开。"
 }
