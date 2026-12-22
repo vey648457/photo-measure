@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "3.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v305.apk.b64",
-  "notes": "大文件攻坚：预览秒开（流式扫描只提取预览、跳过巨型位图包）、等待可取消带进度、超大文件跳过矢量防卡死、矢量解析60秒超时停留预览；修复渐变色块整块变灰（颜色丢失）。"
+  "versionCode": 60,
+  "versionName": "3.0.6",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v306.apk.b64",
+  "notes": "修复专色（PANTONE）颜色丢失：史莱姆等文件紫/绿/品红整块变黑白的问题，矢量颜色与预览一致。"
 }
