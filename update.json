@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "3.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v310.apk.b64",
-  "notes": "修复打开CDR闪退：原生解析改堆内存+大栈线程+子进程隔离，解析失败回退预览不闪退。"
+  "versionCode": 65,
+  "versionName": "3.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v311.apk.b64",
+  "notes": "紧急修复v3.1.0普通文件解析不了：回退子进程隔离，保留爆栈修复。"
 }
