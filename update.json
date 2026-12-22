@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "2.15.21",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v21521.apk.b64",
-  "notes": "修复点更新闪退；更新二级页面，新版弹窗确认，下载进度条。"
+  "versionCode": 53,
+  "versionName": "2.15.22",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v21522.apk.b64",
+  "notes": "更新页面去掉内部编号显示。"
 }
