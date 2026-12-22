@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "2.15.20",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v21520.apk.b64",
-  "notes": "更新二级页面；代码防护加强。"
+  "versionCode": 52,
+  "versionName": "2.15.21",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v21521.apk.b64",
+  "notes": "修复点更新闪退；更新二级页面，新版弹窗确认，下载进度条。"
 }
