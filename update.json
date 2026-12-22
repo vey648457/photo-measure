@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "3.0.9",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v309.apk.b64",
-  "notes": "修复超大老格式CDR打不开（TK系列274MB）：cmpr块流式解压不整块进内存，PowerClip图片正常显示。"
+  "versionCode": 64,
+  "versionName": "3.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v310.apk.b64",
+  "notes": "修复打开CDR闪退：原生解析改堆内存+大栈线程+子进程隔离，解析失败回退预览不闪退。"
 }
