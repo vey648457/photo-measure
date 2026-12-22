@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "3.0.6",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v306.apk.b64",
-  "notes": "修复专色（PANTONE）颜色丢失：史莱姆等文件紫/绿/品红整块变黑白的问题，矢量颜色与预览一致。"
+  "versionCode": 61,
+  "versionName": "3.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v307.apk.b64",
+  "notes": "超大文件也能矢量打开：274MB级文件流式解析不爆内存，位图分级降采样，预览秒开后台解析可取消。"
 }
