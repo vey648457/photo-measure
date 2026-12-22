@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "3.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v311.apk.b64",
-  "notes": "紧急修复v3.1.0普通文件解析不了：回退子进程隔离，保留爆栈修复。"
+  "versionCode": 66,
+  "versionName": "3.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v312.apk.b64",
+  "notes": "紧急回退：恢复到v3.0.8状态（史莱姆正常版），去掉TK流式解析改动，修复打开文件闪退。"
 }
