@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "3.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v301.apk.b64",
-  "notes": "面积单位改为平方米（㎡），宽高仍为 mm。"
+  "versionCode": 56,
+  "versionName": "3.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v302.apk.b64",
+  "notes": "CDR看图新增未转曲提示：含未转曲文字时提示并列出字体名。"
 }
