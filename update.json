@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "3.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v304.apk.b64",
-  "notes": "修复内容识别异常（白块/黑块盖内容）；预览秒开、后台矢量解析；200MB大文件可打开预览，异常文件容错不闪退。"
+  "versionCode": 59,
+  "versionName": "3.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v305.apk.b64",
+  "notes": "大文件攻坚：预览秒开（流式扫描只提取预览、跳过巨型位图包）、等待可取消带进度、超大文件跳过矢量防卡死、矢量解析60秒超时停留预览；修复渐变色块整块变灰（颜色丢失）。"
 }
