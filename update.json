@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "3.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v300.apk.b64",
-  "notes": "版本号规范化为 3.0.0，功能不变。"
+  "versionCode": 55,
+  "versionName": "3.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v301.apk.b64",
+  "notes": "面积单位改为平方米（㎡），宽高仍为 mm。"
 }
