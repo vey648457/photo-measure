@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "3.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v307.apk.b64",
-  "notes": "超大文件也能矢量打开：274MB级文件流式解析不爆内存，位图分级降采样，预览秒开后台解析可取消。"
+  "versionCode": 62,
+  "versionName": "3.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v308.apk.b64",
+  "notes": "修复照片白底被去白露出品红底（整屏品红）；超大文件解析再提速：200MB以上位图采样降到384、快速压缩，解析进度显示百分比。"
 }
