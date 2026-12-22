@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "3.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v303.apk.b64",
-  "notes": "大文件打开大幅提速，修复颜色/黑块显示，切后台回来不重复打开。"
+  "versionCode": 58,
+  "versionName": "3.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v304.apk.b64",
+  "notes": "修复内容识别异常（白块/黑块盖内容）；预览秒开、后台矢量解析；200MB大文件可打开预览，异常文件容错不闪退。"
 }
