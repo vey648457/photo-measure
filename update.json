@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "3.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v322.apk.b64",
-  "notes": "修复微信打开CDR无反应，恢复正常跳转打开。"
+  "versionCode": 93,
+  "versionName": "3.2.3",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v323.apk.b64",
+  "notes": "修复透明底PNG logo显示黑框，圆形logo正常透明显示。"
 }
