@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "3.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v321.apk.b64",
-  "notes": "DXF完整显示：标注、标题栏、填充、文字齐全，支持二进制DXF。"
+  "versionCode": 90,
+  "versionName": "3.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v322.apk.b64",
+  "notes": "修复微信打开CDR无反应，恢复正常跳转打开。"
 }
