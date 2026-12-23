@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "3.1.3",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v313.apk.b64",
-  "notes": "修复对联横批中间白块。"
+  "versionCode": 70,
+  "versionName": "3.1.6",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v316.apk.b64",
+  "notes": "修复史莱姆二维码、天地盖橙色填充及微信文件读取。"
 }
