@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "3.1.6",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v316.apk.b64",
-  "notes": "修复史莱姆二维码、天地盖橙色填充及微信文件读取。"
+  "versionCode": 84,
+  "versionName": "3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v320.apk.b64",
+  "notes": "矢量看图支持 CDR/AI/EPS/PDF/SVG/DXF，首页全新界面与动画，实验性功能移至最底部，新增防误退出。"
 }
