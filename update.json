@@ -1,6 +1,6 @@
 {
-  "versionCode": 93,
-  "versionName": "3.2.3",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v323.apk.b64",
-  "notes": "修复透明底PNG logo显示黑框，圆形logo正常透明显示。"
+  "versionCode": 96,
+  "versionName": "3.2.4",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v324.apk.b64",
+  "notes": "修复史莱姆文件图标变黑、文字黑底框，标尺寸数字间不再有线段。"
 }
