@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "3.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v330.apk.b64",
+  "versionCode": 113,
+  "versionName": "3.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v331.apk.b64",
   "notes": "新增-AI 双引擎解析，新版 AI 文件完整打开\n新增-本地文件搜索、排序与格式分类\n新增-设置页面与开源许可协议\n修复-AI 内嵌图片方向、透明与裁剪显示异常\n修复-AI 文字描边与渐变笔画显示异常\n优化-图稿预览与文件列表布局\n优化-AI 大文件流式解析，降低内存占用"
 }
