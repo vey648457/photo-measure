@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "3.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v331.apk.b64",
-  "notes": "新增-AI 双引擎解析，新版 AI 文件完整打开\n新增-本地文件搜索、排序与格式分类\n新增-设置页面与开源许可协议\n修复-AI 内嵌图片方向、透明与裁剪显示异常\n修复-AI 文字描边与渐变笔画显示异常\n优化-图稿预览与文件列表布局\n优化-AI 大文件流式解析，降低内存占用"
+  "versionCode": 123,
+  "versionName": "3.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/vey648457/photo-measure/main/app-v332.apk.b64",
+  "notes": "新增-大 AI 文件流式打开，画板页完整显示\n新增-全屏预览与透明网格底色\n修复-AI 标尺寸只标注最外框外围尺寸\n修复-AI 投影叠加变黑、渐变顶端笔画缺失\n修复-首页深色模式状态栏与背景色差断层\n修复-矢量看图面板与提示出现时背景闪屏\n优化-矢量看图悬浮玻璃工具栏，胶囊滑动选择\n优化-更多工具与对象列表改为浮动玻璃面板\n优化-浅色玻璃材质与工具栏紧凑化\n优化-操作提示 3 秒渐隐，扩大图稿显示区域"
 }
